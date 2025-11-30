@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "git-rev-sync": "^3.0.2",
-    "screeps-api": "^1.11.0"
+    "screeps-api": "^1.16.0"
   },
   "devDependencies": {
     "@types/mocha": "^7.0.2",
